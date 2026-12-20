@@ -11,6 +11,7 @@ A line belongs in a skill only if a current frontier model gets it wrong or miss
 - This folder is the `unreal-engine-skills-dev` repo, a separate clone in the main repo's gitignored `dev/` folder. Get it from the main repo root with `git clone https://github.com/multipliedtwice/unreal-engine-skills-dev.git dev`. All paths below are relative to the main repo root.
 - The Claude plugin directory rejects scripts, `CLAUDE.md` and `AGENTS.md` from unverified publishers, and Git submodules too. Never commit those to the main repo. Keep tools and maintenance docs here.
 - After a fresh clone, copy the agent instructions to the main repo root, where they are gitignored: `cp dev/agent-files/*.md .`. Edit the copies in `dev/agent-files/` first, then copy again.
+- The directory also refuses skills that install packages or other plugins, log in to services or make lasting changes to the machine. State the fact, link the official page and leave the setup to the user.
 - This folder has its own Git history. Commit and push it separately from the main repo.
 
 ## 1. Research rules
